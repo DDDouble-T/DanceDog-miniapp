@@ -25,7 +25,12 @@
 }
 
 .full-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
   height: 92rpx;
-  line-height: 92rpx;
+  line-height: 1.2;
+  padding: 0;
+  box-sizing: border-box;
 }

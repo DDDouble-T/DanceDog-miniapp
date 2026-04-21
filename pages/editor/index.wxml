@@ -24,7 +24,11 @@
       </view>
     </view>
 
-    <button class="primary-btn submit-btn" bindtap="handleSubmit" disabled="{{!canSubmit}}">
+    <button
+      class="primary-btn submit-btn {{canSubmit ? 'submit-btn-active' : 'submit-btn-disabled'}}"
+      bindtap="handleSubmit"
+      disabled="{{!canSubmit}}"
+    >
       下一步，查看结果
     </button>
   </view>

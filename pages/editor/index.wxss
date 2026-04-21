@@ -18,8 +18,27 @@
 }
 
 .submit-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
   height: 92rpx;
-  line-height: 92rpx;
-  margin-top: 8rpx;
+  line-height: 1.2;
+  margin-top: 20pt;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.submit-btn-active {
+  background: #2563eb !important;
+  color: #ffffff !important;
+  border: none !important;
+  opacity: 1;
+}
+
+.submit-btn-disabled {
+  background: #bfdbfe !important;
+  color: #ffffff !important;
+  border: none !important;
+  opacity: 1;
 }

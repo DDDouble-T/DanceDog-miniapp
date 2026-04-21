@@ -61,6 +61,26 @@ page {
   border: none;
 }
 
+.primary-btn[disabled] {
+  background: #93c5fd !important;
+  color: #ffffff !important;
+  opacity: 1;
+}
+
+.secondary-btn[disabled] {
+  background: #f8fafc !important;
+  color: #94a3b8 !important;
+  border-color: #e2e8f0 !important;
+  opacity: 1;
+}
+
+.ghost-btn[disabled] {
+  background: #ffffff !important;
+  color: #94a3b8 !important;
+  border-color: #e2e8f0 !important;
+  opacity: 1;
+}
+
 .secondary-btn {
   display: flex;
   align-items: center;

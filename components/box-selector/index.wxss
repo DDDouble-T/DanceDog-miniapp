@@ -73,9 +73,14 @@
 }
 
 .small-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 220rpx;
   height: 76rpx;
-  line-height: 76rpx;
+  line-height: 1.2;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 .style-slot {
