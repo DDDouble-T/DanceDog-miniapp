@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/editor/index",
+    "pages/result/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "舞蹈视频匿名化",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f7f8fa",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,56 @@
+<view class="card selector-card">
+  <view class="header">
+    <view>
+      <view class="section-title">2. 首帧框选本人</view>
+      <view class="section-subtitle">在首帧缩略图上框出你自己。这里只做单人框选，后面可扩展成“多人保留”。</view>
+    </view>
+    <view wx:if="{{hasBox}}" class="badge">已框选</view>
+  </view>
+
+  <view wx:if="{{!imageSrc}}" class="placeholder">
+    先上传视频，再在这里框选你本人
+  </view>
+
+  <view wx:else class="selector-wrapper">
+    <view class="stage-shell">
+      <view
+        class="stage"
+        id="stage"
+        style="height: {{displayHeightPx}}px;"
+        catchtouchstart="onTouchStart"
+        catchtouchmove="onTouchMove"
+        catchtouchend="onTouchEnd"
+      >
+        <image class="stage-image" src="{{imageSrc}}" mode="scaleToFill" bindload="onImageLoad" />
+
+        <view
+          wx:if="{{hasBox}}"
+          class="selection-box"
+          style="left: {{boxPx.x}}px; top: {{boxPx.y}}px; width: {{boxPx.w}}px; height: {{boxPx.h}}px;"
+        >
+          <view class="selection-label">我</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="tips">
+      <text>操作提示：按住拖拽即可框选。尽量框紧一点，包含头部和身体主体即可。</text>
+    </view>
+
+    <view wx:if="{{hasBox}}" class="coords">
+      <view class="meta-row">
+        <text class="meta-label">相对坐标</text>
+        <text class="meta-value">{{relativeBoxText}}</text>
+      </view>
+    </view>
+
+    <view class="footer-actions">
+      <button class="ghost-btn small-btn" bindtap="clearBox" disabled="{{!hasBox}}">清除框选</button>
+
+      <view class="style-slot">
+        <view class="slot-title">样式选择（预留）</view>
+        <view class="slot-desc">后续可在这里加入：马赛克 / 彩色小人 / 剪影 / 模糊。</view>
+      </view>
+    </view>
+  </view>
+</view>

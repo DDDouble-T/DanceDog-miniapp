@@ -1,0 +1,31 @@
+<view class="container editor-page">
+  <video-picker value="{{videoAsset}}" bind:picked="handleVideoPicked" />
+
+  <box-selector
+    imageSrc="{{thumbnailPath}}"
+    value="{{selectedBox}}"
+    bind:change="handleBoxChange"
+  />
+
+  <view class="card summary-card">
+    <view class="section-title">3. 提交前确认</view>
+    <view class="summary-list">
+      <view class="meta-row">
+        <text class="meta-label">视频状态</text>
+        <text class="meta-value">{{videoAsset ? '已选择' : '未选择'}}</text>
+      </view>
+      <view class="meta-row">
+        <text class="meta-label">框选状态</text>
+        <text class="meta-value">{{selectedBox ? '已框选本人' : '未框选'}}</text>
+      </view>
+      <view class="meta-row">
+        <text class="meta-label">样式模块</text>
+        <text class="meta-value">已预留，待下个迭代接入</text>
+      </view>
+    </view>
+
+    <button class="primary-btn submit-btn" bindtap="handleSubmit" disabled="{{!canSubmit}}">
+      下一步，查看结果
+    </button>
+  </view>
+</view>

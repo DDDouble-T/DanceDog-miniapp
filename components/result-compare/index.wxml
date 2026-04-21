@@ -1,0 +1,35 @@
+<view class="card compare-card">
+  <view class="header">
+    <view>
+      <view class="section-title">处理结果</view>
+      <view class="section-subtitle">当前先用 mock 数据串联页面流程，后面接上服务端后替换成真实处理结果。</view>
+    </view>
+    <view class="tabs">
+      <view class="tab {{activeTab === 'before' ? 'tab-active' : ''}}" data-tab="before" bindtap="handleTabChange">原视频</view>
+      <view class="tab {{activeTab === 'after' ? 'tab-active' : ''}}" data-tab="after" bindtap="handleTabChange">处理后</view>
+    </view>
+  </view>
+
+  <view class="video-shell">
+    <video
+      wx:if="{{activeTab === 'before'}}"
+      src="{{originalVideo}}"
+      poster="{{coverImage}}"
+      controls
+      objectFit="contain"
+      class="video-player"
+    />
+    <video
+      wx:else
+      src="{{processedVideo}}"
+      poster="{{coverImage}}"
+      controls
+      objectFit="contain"
+      class="video-player"
+    />
+  </view>
+
+  <view class="hint-bar">
+    <text>{{activeTab === 'before' ? '原视频' : '处理后视频'}}</text>
+  </view>
+</view>

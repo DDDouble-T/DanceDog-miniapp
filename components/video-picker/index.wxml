@@ -1,0 +1,28 @@
+<view class="picker-card card">
+  <view class="title-row">
+    <view>
+      <view class="section-title">1. 上传视频</view>
+      <view class="section-subtitle">先选择一个本地跳舞视频，后面会用它的首帧缩略图来框选你本人。</view>
+    </view>
+    <view wx:if="{{value}}" class="badge">已选择</view>
+  </view>
+
+  <button class="primary-btn picker-btn" bindtap="handlePickVideo">
+    {{ value ? '重新选择视频' : '选择视频' }}
+  </button>
+
+  <view wx:if="{{value}}" class="video-meta">
+    <view class="meta-row">
+      <text class="meta-label">时长</text>
+      <text class="meta-value">{{durationText}}</text>
+    </view>
+    <view class="meta-row">
+      <text class="meta-label">分辨率</text>
+      <text class="meta-value">{{value.width}} × {{value.height}}</text>
+    </view>
+    <view class="meta-row">
+      <text class="meta-label">大小</text>
+      <text class="meta-value">{{sizeText}}</text>
+    </view>
+  </view>
+</view>

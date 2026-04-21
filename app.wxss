@@ -1,0 +1,125 @@
+:root {
+  --page-bg: #f7f8fa;
+  --card-bg: #ffffff;
+  --text-main: #1f2329;
+  --text-sub: #6b7280;
+  --primary: #2563eb;
+  --primary-soft: #eff6ff;
+  --border: #e5e7eb;
+  --success: #16a34a;
+}
+
+page {
+  background: var(--page-bg);
+  color: var(--text-main);
+  font-size: 28rpx;
+}
+
+.container {
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 24rpx;
+  padding: 24rpx;
+  box-sizing: border-box;
+  box-shadow: 0 8rpx 24rpx rgba(15, 23, 42, 0.04);
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  margin-bottom: 16rpx;
+}
+
+.section-subtitle {
+  font-size: 24rpx;
+  color: var(--text-sub);
+  line-height: 1.6;
+}
+
+.primary-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 999rpx;
+  font-size: 30rpx;
+  font-weight: 600;
+  border: none;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.primary-btn::after,
+.secondary-btn::after,
+.ghost-btn::after {
+  border: none;
+}
+
+.secondary-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  color: var(--primary);
+  border: 2rpx solid rgba(37, 99, 235, 0.18);
+  border-radius: 999rpx;
+  font-size: 30rpx;
+  font-weight: 600;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.ghost-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  color: var(--text-main);
+  border: 2rpx solid var(--border);
+  border-radius: 999rpx;
+  font-size: 28rpx;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.meta-label {
+  color: var(--text-sub);
+  font-size: 24rpx;
+}
+
+.meta-value {
+  color: var(--text-main);
+  font-size: 24rpx;
+  font-weight: 500;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8rpx 16rpx;
+  border-radius: 999rpx;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: 22rpx;
+}
+
+.placeholder {
+  color: var(--text-sub);
+  text-align: center;
+  padding: 48rpx 24rpx;
+}

@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "编辑视频",
+  "usingComponents": {
+    "video-picker": "/components/video-picker/index",
+    "box-selector": "/components/box-selector/index"
+  }
+}

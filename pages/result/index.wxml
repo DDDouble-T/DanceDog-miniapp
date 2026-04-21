@@ -1,0 +1,30 @@
+<view class="container result-page">
+  <result-compare
+    originalVideo="{{originalVideo}}"
+    processedVideo="{{processedVideo}}"
+    coverImage="{{coverImage}}"
+  />
+
+  <view class="card info-card">
+    <view class="section-title">任务信息</view>
+    <view class="task-list">
+      <view class="meta-row">
+        <text class="meta-label">状态</text>
+        <text class="meta-value">{{statusText}}</text>
+      </view>
+      <view class="meta-row">
+        <text class="meta-label">首版说明</text>
+        <text class="meta-value">当前结果为前端 mock，用于联调页面与交互</text>
+      </view>
+      <view class="meta-row">
+        <text class="meta-label">下一步扩展</text>
+        <text class="meta-value">接服务端任务、进度轮询、样式选择</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="footer-actions">
+    <button class="secondary-btn full-btn" bindtap="handleBackToEditor">返回继续编辑</button>
+    <button class="primary-btn full-btn" bindtap="handleSaveResult">保存结果视频</button>
+  </view>
+</view>
